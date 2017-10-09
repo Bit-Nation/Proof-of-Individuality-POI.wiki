@@ -10,9 +10,7 @@ New innovations which are being actively funded and developed, such as state cha
 
 ### In what way is POI a replacement for biometric ID's?
 
-POI and Virtual Pseudonym Parties is _behavioural biometrics_, whereas DNA, fingerprints, iris scans or facial scans is _static biometrics_.
-
-http://www.techradar.com/news/world-of-tech/future-tech/behavioural-biometrics-the-future-of-security-1302888
+POI and Virtual Pseudonym Parties is _behavioural biometrics_, whereas DNA, fingerprints, iris scans or facial scans is [_static biometrics_](http://www.techradar.com/news/world-of-tech/future-tech/behavioural-biometrics-the-future-of-security-1302888).
 
 The "nyms" in the pseudonym parties verify one another, and that they are not doing another party simultaneously, and since all pseudonym parties happen at the exact same time, that is a proof-of-individuality.
 
