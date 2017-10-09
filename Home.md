@@ -13,3 +13,7 @@ New innovations which are being actively funded and developed, such as state cha
 POI and Virtual Pseudonym Parties is _behavioural biometrics_, whereas DNA, fingerprints, iris scans or facial scans is _static biometrics_.
 
 http://www.techradar.com/news/world-of-tech/future-tech/behavioural-biometrics-the-future-of-security-1302888
+
+The "nyms" in the pseudonym parties verify one another, and that they are not doing another party simultaneously, and since all pseudonym parties happen at the exact same time, that is a proof-of-individuality.
+
+The pseudonym event happens once a month, and each month gives you a new POI, on a new private key, which is not traceable to your previous POI, and so POIs are entirely pseudo-anonymous.
