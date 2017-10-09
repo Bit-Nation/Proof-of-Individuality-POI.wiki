@@ -15,3 +15,5 @@ POI and Virtual Pseudonym Parties is _behavioural biometrics_, whereas DNA, fing
 The "nyms" in the pseudonym parties verify one another, and that they are not doing another party simultaneously, and since all pseudonym parties happen at the exact same time, that is a proof-of-individuality.
 
 The pseudonym event happens once a month, and each month gives you a new POI, on a new private key, which is not traceable to your previous POI, and so POIs are entirely pseudo-anonymous.
+
+### When you say "nyms" - what do you mean? Can you please explain more in detail what it is?
