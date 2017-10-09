@@ -17,3 +17,6 @@ The "nyms" in the pseudonym parties verify one another, and that they are not do
 The pseudonym event happens once a month, and each month gives you a new POI, on a new private key, which is not traceable to your previous POI, and so POIs are entirely pseudo-anonymous.
 
 ### When you say "nyms" - what do you mean? Can you please explain more in detail what it is?
+
+>Each and every one of us contains an indefinite amount of possibilities, each of such able potentially to develop an ‘I’ that is consistent coherent and interesting. Each of which has or may have a name or a ‘Nym’, as the case may be. 
+-Wildcat2030
