@@ -18,5 +18,10 @@ The pseudonym event happens once a month, and each month gives you a new POI, on
 
 ### When you say "nyms" - what do you mean? Can you please explain more in detail what it is?
 
+A "nym" is the word we use to describe a human individual.
+
 >Each and every one of us contains an indefinite amount of possibilities, each of such able potentially to develop an ‘I’ that is consistent coherent and interesting. Each of which has or may have a name or a ‘Nym’, as the case may be. 
 -Wildcat2030
+
+### How will the video verification hangouts be organised?
+
