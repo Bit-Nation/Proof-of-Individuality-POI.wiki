@@ -27,3 +27,4 @@ A "nym" is the word we use to describe a human individual.
 
 With a smart contract on Ethereum. Each user has to register each month, and put in a deposit (an "anti bot deposit"), which they get back after the event. The smart contract then pairs all users (potentially 3 billion and more) into groups, by random, and gives each group a video hangout address (like appear.in/your_pseudonym_party_address), and the users then join their party, and hand out NYM points to the other users, over a period of 15 minutes.
 
+The NYM points are to defend against bots, and balanced so that 3 nyms win over 2 nyms, so to attack the Virtual Pseudonym Parties network with bots, for every group where bots had a majority, there would be lots of groups where they only had 1 or 2 nyms. The deposit (anti-bot deposit) is lost of not verified, making it costly to bot attack the POI network.
