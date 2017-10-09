@@ -23,7 +23,7 @@ A "nym" is the word we use to describe a human individual.
 >Each and every one of us contains an indefinite amount of possibilities, each of such able potentially to develop an ‘I’ that is consistent coherent and interesting. Each of which has or may have a name or a ‘Nym’, as the case may be. 
 -Wildcat2030
 
-A NYM point is a cryptographic token on Ethereum.
+A NYM point is an ephemeral cryptographic token on Ethereum, just as POIs.They're solely used in the pseudonymous party, and then immediately discarded after the POI party ends. 
 
 ### How will the video verification hangouts be organised?
 
