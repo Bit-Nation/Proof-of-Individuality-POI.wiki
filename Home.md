@@ -25,3 +25,5 @@ A "nym" is the word we use to describe a human individual.
 
 ### How will the video verification hangouts be organised?
 
+With a smart contract on Ethereum. Each user has to register each month, and put in a deposit (an "anti bot deposit"), which they get back after the event. The smart contract then pairs all users (potentially 3 billion and more) into groups, by random, and gives each group a video hangout address (like appear.in/your_pseudonym_party_address), and the users then join their party, and hand out NYM points to the other users, over a period of 15 minutes.
+
